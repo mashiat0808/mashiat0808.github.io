@@ -36,7 +36,7 @@
       gtag("config", "G-BH8V4Y4GWW");
     </script>
     <script
-      data-goatcounter="https://fraxhost.goatcounter.com/count"
+      data-goatcounter="https://{{ site.goatcounter_code }}.goatcounter.com/count"
       async
       src="//gc.zgo.at/count.js"
     ></script>
@@ -197,7 +197,7 @@
         </div>
         <script>
           fetch(
-            "https://fraxhost.goatcounter.com/counter/" +
+            "https://{{ site.goatcounter_code }}.goatcounter.com/counter/" +
               encodeURIComponent(location.pathname) +
               ".json",
           )

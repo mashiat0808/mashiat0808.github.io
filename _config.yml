@@ -7,3 +7,6 @@ defaults:
       type: "posts"
     values:
       page_css: blog
+
+# Your GoatCounter site code (https://<code>.goatcounter.com)
+goatcounter_code: mashiat0808
