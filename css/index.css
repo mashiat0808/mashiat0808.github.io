@@ -161,8 +161,10 @@
 /* ─── Scrollable News & Updates ─────────────────────── */
 
 .news-scroll {
-  max-height: 22rem;
+  max-height: 18rem;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
   padding: 0.75rem 0.75rem 0.75rem 1rem;
   border: 1px solid var(--color-border);
   border-radius: var(--border-radius);
