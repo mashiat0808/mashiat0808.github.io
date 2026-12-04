@@ -16,24 +16,26 @@
       href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <title>Mashiat Amin Farin</title>
+    {% if page.page_name and page.page_name != "About" %}{% assign page_title = page.page_name | append: " | " | append: site.title %}{% else %}{% assign page_title = site.title %}{% endif %}
+    <title>{{ page_title }}</title>
+    <meta name="description" content="{{ page.description | default: site.description }}" />
+    <meta name="author" content="{{ site.title }}" />
+    <link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="{{ site.title }}" />
+    <meta property="og:title" content="{{ page_title }}" />
+    <meta property="og:description" content="{{ page.description | default: site.description }}" />
+    <meta property="og:url" content="{{ site.url }}{{ page.url | replace: 'index.html', '' }}" />
+    <meta property="og:image" content="{{ site.url }}/assets/images/favicon.jpeg" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="{{ page_title }}" />
+    <meta name="twitter:description" content="{{ page.description | default: site.description }}" />
+    <meta name="twitter:image" content="{{ site.url }}/assets/images/favicon.jpeg" />
     <script>
       (function () {
         var s = localStorage.getItem("colorScheme");
         if (s) document.documentElement.style.colorScheme = s;
       })();
-    </script>
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-BH8V4Y4GWW"
-    ></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
-      gtag("config", "G-BH8V4Y4GWW");
     </script>
     <script
       data-goatcounter="https://{{ site.goatcounter_code }}.goatcounter.com/count"
@@ -219,7 +221,7 @@
 
         <footer class="footer">
           <div class="footer-inner">
-            <span class="footer-copy">Mashiat Amin Farin &copy; 2026</span>
+            <span class="footer-copy">Mashiat Amin Farin &copy; {{ site.time | date: "%Y" }}</span>
             <div class="footer-links">
               <a href="mailto:MashiatAmin.Farin@utdallas.edu" aria-label="Email">
                 <i class="fas fa-envelope" style="color: #ea4335"></i>
