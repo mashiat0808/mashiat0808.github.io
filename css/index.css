@@ -177,3 +177,22 @@
   border-radius: 3px;
 }
 .news-scroll .education-list li:last-child { border-bottom: none; }
+
+/* ─── About Me focus list ───────────────────────────── */
+
+.about-list {
+  margin: 0.25rem 0 0.9rem;
+  padding-left: 1.2rem;
+}
+.about-list li {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--color-text);
+  margin-bottom: 0.4rem;
+  text-align: justify;
+}
+.about-list li::marker { color: var(--color-primary); }
+.about-list strong {
+  color: var(--color-text-emphasized);
+  font-weight: 600;
+}
